@@ -15,7 +15,7 @@ Bu proje, C# (.NET Windows Forms) ve OpenCvSharp kullanılarak geliştirilmiş b
 
 ## Ekran Görüntüleri
 ![Marie Curie Test Ekranı](marie_curie.png)
-![Barış Manço Test Ekranı](baris_manco.png)
+![Barış Manço Test Ekranı](barıs_manco.png)
 
 ## Öğrenci ve Ders Bilgileri
 - **İsim - Soyisim:** Melike Keke
